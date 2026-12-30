@@ -1,0 +1,6 @@
+{
+  "name": "GameX",
+  "description": "A cross-platform social gaming platform built with React Native and TypeScript to discover, play, create, and share interactive games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
